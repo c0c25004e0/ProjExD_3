@@ -169,7 +169,7 @@ def main():
                 # ゲームオーバー時に，こうかとん画像を切り替え，1秒間表示させる
                 fonto = pg.font.Font(None, 80)
                 txt = fonto.render("Game Over", True, (255, 0, 0))
-                screen.blit(txt, [WIDTH//2-150, HEIGHT//2])
+                screen.blit(txt, [WIDTH//2-150, HEIGHT//2])  #d
                 bird.change_img(8, screen)
                 pg.display.update()
                 time.sleep(1)
