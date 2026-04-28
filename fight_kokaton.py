@@ -214,7 +214,7 @@ def main():
         score.update(screen)
         pg.display.update()
         tmr += 1
-        clock.tick(50)
+        clock.tick(50) #e
 
 
 if __name__ == "__main__":
