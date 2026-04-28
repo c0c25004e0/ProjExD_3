@@ -142,6 +142,9 @@ class Bomb:
 
 
 class Score:
+    """
+    爆弾を打ち落とすとスコアが出るクラス。
+    """
     def __init__(self):
         self.fonto = pg.font.SysFont(None, 30)  # フォント設定
         self.color = (0, 0, 255)  # 青
